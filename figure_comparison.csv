@@ -1,0 +1,7 @@
+panel,line_pixel_row,line_value_nm,nearest_trajectory,sheet_mean_nm,difference_nm,read_accuracy_nm,note
+Fig. 4C WT,1466.5,0.188,LC3WT_Rep1,0.189,-0.001,0.007,
+Fig. 4C WT,1469.0,0.169,LC3WT_Rep2,0.169,-0.000,0.007,
+Fig. 4C Mut1,1594.5,1.990,LC3Loop6Mutant1_Rep1,1.985,+0.004,0.029,
+Fig. 4C Mut1,1645.5,0.508,LC3Loop6Mutant1_Rep2,0.517,-0.009,0.029,coincides with the 0.5 nm reference line
+Fig. 4C Mut2,1762.5,0.498,LC3Loop6Mutant2_Rep1,0.496,+0.002,0.007,coincides with the 0.5 nm reference line
+Fig. 4C Mut2,1782.5,0.351,LC3Loop6Mutant2_Rep2,0.347,+0.004,0.007,
