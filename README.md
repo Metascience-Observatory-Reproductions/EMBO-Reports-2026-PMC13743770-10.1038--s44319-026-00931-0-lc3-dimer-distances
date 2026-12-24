@@ -143,7 +143,7 @@ level[750] = 0.0
 f = 0.21 + 0.03 * np.sin(2 * np.pi * T / 180) + level + 0.024 * z
 mut2_rep1 = np.empty(751)
 mut2_rep1[0:535] = f[0:535]              # rows 0, 531 and 532 hold other values
-mut2_rep1[535:750] = f[531:746]          # rows 535-749 repeat rows 531-745
+mut2_rep1[535:750] = f[531:746]          # rows 535-749 hold the values of rows 531-745
 mut2_rep1[750] = f[750]
 mut2_rep1 = np.round(mut2_rep1, 4)
 
